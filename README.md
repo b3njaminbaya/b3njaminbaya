@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://benjaminbaya.com">
-  <img src="https://benjaminbaya.com/og-image.png" alt="Benjamin Baya: I help businesses build, automate and grow with technology" width="760" />
+  <img src="https://benjaminbaya.com/og-image.png?v=2" alt="Benjamin Baya: I help businesses build, automate and grow with technology" width="760" />
 </a>
 
 # Hi, I'm Benjamin Baya
