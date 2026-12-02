@@ -1,14 +1,14 @@
 <div align="center">
 
 <a href="https://benjaminbaya.com">
-  <img src="https://benjaminbaya.com/og-image.png?v=2" alt="Benjamin Baya: I help businesses build, automate and grow with technology" width="760" />
+  <img src="https://benjaminbaya.com/og-image.png?v=3" alt="Benjamin Baya: I help organisations build, automate and grow with technology" width="760" />
 </a>
 
 # Hi, I'm Benjamin Baya
 
-**Software Engineer & Business Technology Consultant** · Nairobi, Kenya
+**Software Engineer & Technology Consultant** · Nairobi, Kenya
 
-I help businesses build, automate and grow with technology.
+I help organisations build, automate and grow with technology.
 
 [![Website](https://img.shields.io/badge/Website-benjaminbaya.com-2447d6?style=for-the-badge)](https://benjaminbaya.com)
 [![Book a consultation](https://img.shields.io/badge/Book_a_consultation-Free_20_min-0e1116?style=for-the-badge)](https://www.teevexa.com/book-consultation)
@@ -36,23 +36,24 @@ I help businesses build, automate and grow with technology.
 
 ## Selected work
 
-**Business and product work** (full case studies on my website)
+**Business and product work** (projects marked with a case study have a full write-up on my website)
 
 | Project | What it is |
 |---|---|
-| [Becof Organic Chemicals](https://benjaminbaya.com/work/becof-organic-chemicals) | Commerce and operations platform for an agricultural business, with M-Pesa payments |
-| [Buzlin](https://benjaminbaya.com/work/buzlin) | Modernising a multi-vendor marketplace and service-booking platform across seven apps |
-| [BuzRyde](https://benjaminbaya.com/work/buzryde) | Rider, driver and operations systems for a Canadian ride-hailing service |
-| [Esteric Kitchens & Interiors](https://benjaminbaya.com/work/esteric-kitchens) | Marketing website and CRM for a kitchen and interior design company |
-| [Melamart Enterprises](https://benjaminbaya.com/work/melamart-enterprises) | Website and hire-management system for a scaffolding company |
-| Morara Home Furniture | Online store for a furniture business in Nairobi, Kenya |
+| [Becof Organic Chemicals](https://benjaminbaya.com/work/becof-organic-chemicals) | Commerce and operations platform for an agricultural business, with M-Pesa payments (case study) |
+| [Buzlin](https://benjaminbaya.com/work/buzlin) | Modernising a multi-vendor marketplace and service-booking platform across seven apps (case study) |
+| [BuzRyde](https://benjaminbaya.com/work/buzryde) | Rider, driver and operations systems for a Canadian ride-hailing service (case study) |
+| [ArtisticBuz](https://www.artisticbuz.com) | Hair transplant cost estimator and clinic referral platform, built at Buzlin Holdings |
+| [Esteric Kitchens & Interiors](https://esteric-web.vercel.app) | Marketing website and CRM for a kitchen and interior design company |
+| Melamart Enterprises | Website and hire-management system for a scaffolding company |
+| [Morara Home Furniture](https://www.morarahomefurniture.com) | Storefront redesign and SEO for an online furniture store in Nairobi, Kenya |
 
 **Teevexa products** (shipped through my company, [Teevexa Ltd](https://www.teevexa.com))
 
 | Project | What it is |
 |---|---|
-| [Teevexa Trace](https://benjaminbaya.com/work/teevexa-trace) | Supply chain traceability: two mobile apps on Google Play ([Trace](https://play.google.com/store/apps/details?id=com.teevexa.trace), [Field](https://play.google.com/store/apps/details?id=com.teevexa.field)) with offline event logging and public batch verification |
-| [TeeDesk](https://github.com/teevexa/teedesk) | Open-source, self-hosted AI customer support for web chat, WhatsApp and Telegram |
+| [Teevexa Trace](https://benjaminbaya.com/work/teevexa-trace) | Supply chain traceability (case study): two mobile apps on Google Play ([Trace](https://play.google.com/store/apps/details?id=com.teevexa.trace), [Field](https://play.google.com/store/apps/details?id=com.teevexa.field)) with offline event logging and public batch verification |
+| [TeeDesk](https://github.com/teevexa/teedesk) | Open-source, self-hosted AI customer support for web chat, WhatsApp and Telegram ([case study](https://benjaminbaya.com/work/teedesk)) |
 | [Teevexa platform](https://github.com/teevexa/teevexa-platform) | The website, quote funnel, client portal and internal CRM behind teevexa.com |
 | [CyberGuard AI](https://github.com/teevexa/cyberguard-ai) | Open-source threat detection for teams without a security department |
 
@@ -61,7 +62,7 @@ I help businesses build, automate and grow with technology.
 | Project | What it is |
 |---|---|
 | [Nyuzi](https://github.com/b3njaminbaya/nyuzi) | Circular-fashion marketplace with donation-to-product traceability and M-Pesa checkout |
-| [Tafsiri AI](https://github.com/b3njaminbaya/tafsiri-ai) | Machine translation for Kenya's languages, with an active-learning review loop |
+| [Tafsiri AI](https://github.com/b3njaminbaya/tafsiri-ai) | Machine translation for Kenya's languages, with an active-learning review loop ([case study](https://benjaminbaya.com/work/tafsiri-ai)) |
 | [Ordo](https://github.com/b3njaminbaya/ordo) | Project management with real-time collaboration |
 | [Micro-Donations Platform](https://github.com/b3njaminbaya/micro-donations-platform) | Small donations with M-Pesa, recurring giving and payouts |
 | [Aptigraph](https://github.com/b3njaminbaya/aptigraph) | Coding-practice tracker with spaced repetition and analytics |
